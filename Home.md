@@ -1,5 +1,5 @@
 # Welcome to the identidock-Wiki! 
-# peter1938
+# peter1938/identidock
 
 **Vorgeschlagene Projekt-Struktur:**  
 
